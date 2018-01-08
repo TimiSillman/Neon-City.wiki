@@ -5,7 +5,7 @@
 
 ![](https://i.imgur.com/RfA1bSm.gif)
 
-Walljump
+Esim. Walljump
 
 ### Aseet
 
