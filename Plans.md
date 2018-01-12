@@ -7,6 +7,7 @@
 [Teema](#teema)
 
 [Aseet](#aseet)
+[Sounds](#sounds)
 
 ## Seloste-pelistä
 
@@ -42,6 +43,6 @@ Maasta nostettavissa erillaisia aseita
 
 Futuristinen neon kaupunki
 
-### Äänimaailma
+### Sounds
 
 [Taustamusiikki tyyli](https://www.youtube.com/watch?v=MkgR0SxmMKo)
