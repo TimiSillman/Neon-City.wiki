@@ -4,16 +4,16 @@
 
 [Plans](plans)
 
-&nbsp;[Seloste pelistä](plans#Seloste-pelistä)
+&nbsp;&nbsp;[Seloste pelistä](plans#Seloste-pelistä)
 
-&nbsp;[Esimerkkejä](plans#esimerkkejä)
+&nbsp;&nbsp;[Esimerkkejä](plans#esimerkkejä)
 
-&nbsp;[Movement](plans#movement)
+&nbsp;&nbsp;[Movement](plans#movement)
 
-&nbsp;[Teema](plans#teema)
+&nbsp;&nbsp;[Teema](plans#teema)
 
-&nbsp;[Aseet](plans#aseet)
+&nbsp;&nbsp;[Aseet](plans#aseet)
 
-&nbsp;[Sounds](plans#sounds)
+&nbsp;&nbsp;[Sounds](plans#sounds)
 
 [Aikataulu](aikataulu)
