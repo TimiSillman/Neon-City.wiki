@@ -1,1 +1,2 @@
-yes
+#Content
+[Home](home)
