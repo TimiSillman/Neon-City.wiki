@@ -1,6 +1,13 @@
 # Ideoita
 
 Kaikki ideat...
+## Seloste pelistä
+
+Lähdetään rakentamaan neljän(?) pelaajan multiplayer arena shooter peliä. Pelissä on tarkoitus tuhota vastustajat, joko aseilla tai vastustajan tiputtua "laavaan".
+
+Peli rajoitettu pieneen arenaan joka on 2.5D muodossa, joten liikumenen kentässä tapahtuu 2D muodossa(X ja Y akselilla).
+
+Pelin kulku alkaa kun kaikki pelaajat asetetaan areenalle. Areenalla on ase spawneja josta pelaajat voivat ottaa aseen käyttöön. Pelin jatkuessa alhaalta alkaa nousemaan "laavaa" tai jotain muuta vastaavaa ja pelaajien täytyy karata tätä ylöspäin.
 
 ## Esimerkkejä
 
