@@ -1,6 +1,6 @@
 # Ideoita
 
-Kaikki ideat...
+[create an anchor](#anchors-in-markdown)
 ## Seloste pelistä
 
 Lähdetään rakentamaan neljän(?) pelaajan multiplayer arena shooter peliä. Pelissä on tarkoitus tuhota vastustajat, joko aseilla tai vastustajan tiputtua "laavaan".
