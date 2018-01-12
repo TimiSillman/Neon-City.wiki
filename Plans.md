@@ -6,7 +6,7 @@
 
 [Aseet](#aseet)
 
-## Seloste pelistä
+## Seloste-pelistä
 
 Lähdetään rakentamaan neljän(?) pelaajan multiplayer arena shooter peliä. Pelissä on tarkoitus tuhota vastustajat, joko aseilla tai vastustajan tiputtua "laavaan".
 
