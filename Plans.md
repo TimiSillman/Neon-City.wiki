@@ -1,7 +1,7 @@
 # Ideoita
 
 [Seloste pelistä](#Seloste-pelistä)
-
+[Esimerkkejä](#esimerkkejä)
 [Movement](#movement)
 
 [Teema](#teema)
