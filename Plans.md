@@ -37,4 +37,4 @@ Futuristinen neon kaupunki
 
 ### Äänimaailma
 
-![](https://www.youtube.com/watch?v=MkgR0SxmMKo)
+[Taustamusiikki tyyli](https://www.youtube.com/watch?v=MkgR0SxmMKo)
