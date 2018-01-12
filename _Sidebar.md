@@ -3,6 +3,17 @@
 [Home](home)
 
 [Plans](plans)
-[yes](plans#esimerkkejä)
+
+[Seloste pelistä](plans#Seloste-pelistä)
+
+[Esimerkkejä](plans#esimerkkejä)
+
+[Movement](plans#movement)
+
+[Teema](plans#teema)
+
+[Aseet](plans#aseet)
+
+[Sounds](plans#sounds)
 
 [Aikataulu](aikataulu)
