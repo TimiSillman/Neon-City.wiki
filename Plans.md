@@ -4,6 +4,8 @@
 
 [Movement](#movement)
 
+[Teema](#teema)
+
 [Aseet](#aseet)
 
 ## Seloste-pelistä
