@@ -1,7 +1,9 @@
 # Ideoita
 
-[Seloste pelistä](#Seloste pelistä)
+[Seloste pelistä](#Seloste-pelistä)
+
 [Movement](#movement)
+
 [Aseet](#aseet)
 
 ## Seloste pelistä
