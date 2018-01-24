@@ -8,6 +8,8 @@
 
 [Teema](#teema)
 
+[Kartta](#kartta)
+
 [Aseet](#aseet)
 
 [Sounds](#sounds)
@@ -45,6 +47,13 @@ Maasta nostettavissa erillaisia aseita
 ![](https://i.pinimg.com/736x/c1/af/d0/c1afd046a390c4376f38b954e19e7d03.jpg)
 
 Futuristinen neon kaupunki
+
+### Kartta
+
+Eri mappeja tällä tyylillä, missä "Peli kenttä" keskellä, ja rakennuksia sivuissa joista voi hyppiä ylöspäin,
+mapit pakottaa pelaajat nousemaan korkeammalle kun jotain "laavaa" yms nousee alapuolelta
+
+![](https://i.imgur.com/FJqBBge.png)
 
 ### Sounds
 
