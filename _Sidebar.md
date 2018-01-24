@@ -12,6 +12,8 @@
 
 &nbsp;&nbsp;[Teema](plans#teema)
 
+&nbsp;&nbsp;[Kartta](plans#kartta)
+
 &nbsp;&nbsp;[Aseet](plans#aseet)
 
 &nbsp;&nbsp;[Sounds](plans#sounds)
