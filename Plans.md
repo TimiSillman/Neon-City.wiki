@@ -34,6 +34,10 @@ Esim. Walljump
 
 "2.5D"
 
+## Ensimmäinen versio movement/walljump koodistamme: 
+
+![](https://i.gyazo.com/1bf00449e6969cef7d084efcf6783187.gif)
+
 ### Aseet
 
 ![](https://media.giphy.com/media/IUFb9zbKvF4Eo/giphy.gif)
