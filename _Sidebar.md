@@ -19,3 +19,5 @@
 &nbsp;&nbsp;[Sounds](plans#sounds)
 
 [Aikataulu](aikataulu)
+
+[Progress](progress)
