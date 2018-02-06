@@ -4,3 +4,4 @@
 | Viikko 3      | Suunnittelu  |  1h | - |
 | Viikko 4 | Suunnittelua/Koodausta: Liikkuminen, WallJump, WallClimb| 5h | 10h |
 | Viikko 5 | Epätoivosta koodausta | 6h | 6h |
+| Viikko 6 | Ase toiminta, pickupit, liikkumisen koodin muutos | 3h | 3h |
