@@ -63,7 +63,7 @@ mapit pakottaa pelaajat nousemaan korkeammalle kun jotain "laavaa" yms nousee al
 
 [Taustamusiikki tyyli](https://www.youtube.com/watch?v=MkgR0SxmMKo)
 
-### Verkkototeutus
+### Networking
 
 [Forge networking remastered](https://assetstore.unity.com/packages/tools/network/forge-networking-remastered-38344)
 
