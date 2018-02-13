@@ -18,6 +18,9 @@
 
 &nbsp;&nbsp;[Sounds](plans#sounds)
 
+&nbsp;&nbsp;[Networking](plans#networking)
+
+
 [Aikataulu](aikataulu)
 
 [Progress](progress)
