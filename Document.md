@@ -19,6 +19,10 @@ Unity vaati asennuksen Photon Unitu Networking(PUN) asset storesta tämän jälk
 
 ![](https://i.imgur.com/wKTC8Vd.png)
 
-Kyseisessä kuvassa näemme Vaaditut komponentit tiedon välittämiseksi palvelimen ja pelaajan välillä.
+Kyseisessä kuvassa näemme Vaaditut komponentit tiedon välittämiseksi palvelimen ja pelaajan välillä. Tärkein komponentti on Photon View. Tämä komponentti lähettää kaiken tiedon mitä haluttaan lähetettävän. Tässä tapauksessa lähetämme sijainti tiedon x, y, z ja kierto tiedon toiselle pelaajalle, mutta emme kuitenkaan lähetä tieto aivan suoraan kyseisenä tietona. Viemme tiedon Photon Transform View komponentin kautta. Tämä komponentti käsittelee sijainti tiedon sopivaksi lähetettäväksi verkon ylitse. 
+
+### Haasteet
+
+Verkkopeli ominaisuus aiheuttaa monia haasteita esim. Joudumme käsittelemään monen pelaajan kameroita, mitkä muuttujat on lokaalisia ja mitkä globaaleja. Monen kameran käsittel joudutaan käsittelemään Photonin omalla komennolla PhotonNetwork.IsMine Tällä voimme saada tiedon onko kyseinen objekti oma vai toisen. Tällä määritämme mitkä kamerat ovat päällä ja mitkä ei.
 
 
