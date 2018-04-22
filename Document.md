@@ -9,7 +9,7 @@ Tutkittuamme monenlaisia vaihtoehtoja multiplayer toteutukseen päädyimme Photo
 
 ## Photon Networking
 
-Pystytimme oman palvelimen kyseiselle verkko toteutukselle. Tämä oli onnistui yksinkertaisesti asentamalla Windows server koneelle ja asentamalla Photon Network Server annetulta sivuilta. 
+Pystytimme oman palvelimen kyseiselle verkko toteutukselle. Tämä onnistui yksinkertaisesti asentamalla Windows server koneelle ja asentamalla Photon Network Server annetulta sivuilta. 
 
 ### Unity
 
