@@ -20,6 +20,8 @@ Täällä Saavutamme kyseisen tuloksen. Samme taustan sumeaksi jahalutun näkym�
 
 Pystytimme oman palvelimen kyseiselle verkko toteutukselle. Tämä onnistui yksinkertaisesti asentamalla Windows server koneelle ja asentamalla Photon Network Server Photonin sivuilta. Tämä serveri linsenssi mahdollistaa 100 yhdenaikaisen pelaajan. Ostamalla paremman lisenssin voimme nostaa tätä rajaa.
 
+Käytimme tätä tutoriaalia photon networking toeutuksessa: https://www.youtube.com/watch?v=MF5yhBkeiTU
+
 ### Unity
 
 Unity vaati asennuksen Photon Unitu Networking(PUN) asset storesta tämän jälkeen meillä oli käytettävissä kaikki photonin komennot ja komponentit. 
