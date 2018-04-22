@@ -23,6 +23,6 @@ Kyseisessä kuvassa näemme Vaaditut komponentit tiedon välittämiseksi palveli
 
 ### Haasteet
 
-Verkkopeli ominaisuus aiheuttaa monia haasteita esim. Joudumme käsittelemään monen pelaajan kameroita, mitkä muuttujat on lokaalisia ja mitkä globaaleja. Monen kameran käsittel joudutaan käsittelemään Photonin omalla komennolla PhotonNetwork.IsMine Tällä voimme saada tiedon onko kyseinen objekti oma vai toisen. Tällä määritämme mitkä kamerat ovat päällä ja mitkä ei.
+Verkkopeli ominaisuus aiheuttaa monia haasteita esim. Joudumme käsittelemään monen pelaajan kameroita, mitkä muuttujat on lokaalisia ja mitkä globaaleja. Monen kameran käsittel joudutaan käsittelemään Photonin omalla komennolla PhotonNetwork.IsMine Tällä voimme saada tiedon onko kyseinen objekti oma vai toisen. Tällä määritämme mitkä kamerat ovat päällä ja mitkä ei. Määrittelemme myös pelaaja ohjaukset tämän myötä. Suljemme toisten pelaajien ohjaukset, joten toiset pelajaat eivät pysty ohjaamaan toisia pelaajia.
 
 
