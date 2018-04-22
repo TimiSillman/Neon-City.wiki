@@ -7,6 +7,12 @@ Lopputyön tavoitteena oli oppia uusia menetelmiä Unity pelimoottorissa. Molemm
 
 Tutkittuamme monenlaisia vaihtoehtoja multiplayer toteutukseen päädyimme Photon Networkin järjestelmään. Tutkimme Unityn, Forge Networking, steamin ja Photon Networking tarjoamaa verkkopeli ominaisuutta. Päädyimme Photon Networking toteutukseen suosittellujen myötä. 
 
+## Unity
+
+### Kamera Blur
+
+Käytimme saavuttaksemme blur efektin taustalle kahta kameraa jotka renderöi eri osia mitkä olemme määrittäneet. Käytimme tässä osiossa unityn tarjoamaa post processing työkalua.
+
 ## Photon Networking
 
 Pystytimme oman palvelimen kyseiselle verkko toteutukselle. Tämä onnistui yksinkertaisesti asentamalla Windows server koneelle ja asentamalla Photon Network Server Photonin sivuilta. Tämä serveri linsenssi mahdollistaa 100 yhdenaikaisen pelaajan. Ostamalla paremman lisenssin voimme nostaa tätä rajaa.
