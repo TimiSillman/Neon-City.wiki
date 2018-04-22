@@ -38,8 +38,8 @@ Verkkopeli ominaisuus aiheuttaa monia haasteita esim. Joudumme käsittelemään 
 
 Olli: 5
 
-Timi: 5
+Timi: 5 
 
-Käytimme vaadittuja ominaisuuksia unitystä ja teimme paljon asioita aihe alueen ulkopuolelta.
+Käytimme vaadittuja ominaisuuksia unitystä ja teimme paljon asioita aihe alueen ulkopuolelta. Molemmat käytimme tähän ~
 
 
