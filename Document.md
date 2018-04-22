@@ -9,9 +9,10 @@ Tutkittuamme monenlaisia vaihtoehtoja multiplayer toteutukseen päädyimme Photo
 
 ## Unity
 
-### Kamera Blur
+### 
+### Kamera Blur tausta
 
-Käytimme saavuttaksemme blur efektin taustalle kahta kameraa jotka renderöi eri osia mitkä olemme määrittäneet. Käytimme tässä osiossa unityn tarjoamaa post processing työkalua.
+Käytimme saavuttaksemme blur efektin taustalle kahta kameraa jotka renderöi eri osia mitkä olemme määrittäneet. Käytimme tässä osiossa unityn tarjoamaa post processing työkalua. Molemmille kameroille asetimme omat post processing asetukset.
 
 ## Photon Networking
 
