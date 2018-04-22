@@ -1,7 +1,7 @@
 # Neon City
 
 ## Johdanto
-Lopputyön tavoitteena oli oppia uusia menetelmiä Unity pelimoottorissa. Molemmilla meillä pohjana oli jo kokemusta unity pelimoottorista. Lähdimme toteuttamaan arena multiplayer shooteria. Multiplayer osia oli molimmille meille uutta, joten lähdimme tutkimaan asiaa tarkemmin.
+Lopputyön tavoitteena oli oppia uusia menetelmiä Unity pelimoottorissa. Molemmilla meillä pohjana oli jo kokemusta unity pelimoottorista. Lähdimme toteuttamaan arena multiplayer shooteria. Multiplayer osia oli molimmille meille uutta, joten lähdimme tutkimaan asiaa tarkemmin. Tässä dokumentissa käymme läpi asioita jotka ei käy ilmi koodissa tai itse pelissä.
 
 ## Toteutus
 
