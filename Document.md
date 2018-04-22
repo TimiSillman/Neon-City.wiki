@@ -11,7 +11,7 @@ Tutkittuamme monenlaisia vaihtoehtoja multiplayer toteutukseen päädyimme Photo
 
 Pystytimme oman palvelimen kyseiselle verkko toteutukselle. Tämä oli onnistui yksinkertaisesti asentamalla Windows server koneelle ja asentamalla Photon Network Server annetulta sivuilta. 
 
-### Unity toteutus
+### Unity
 
 Unity vaati asennuksen Photon Unitu Networking(PUN) asset storesta tämän jälkeen meillä oli käytettävissä kaikki photonin komennot ja komponentit. 
 
