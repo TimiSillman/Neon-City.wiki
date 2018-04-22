@@ -19,4 +19,6 @@ Unity vaati asennuksen Photon Unitu Networking(PUN) asset storesta tämän jälk
 
 ![](https://i.imgur.com/wKTC8Vd.png)
 
+Kyseisessä kuvassa näemme Vaaditut komponentit tiedon välittämiseksi palvelimen ja pelaajan välillä.
+
 
