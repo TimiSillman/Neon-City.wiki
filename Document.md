@@ -17,6 +17,6 @@ Unity vaati asennuksen Photon Unitu Networking(PUN) asset storesta tämän jälk
 
 ### Photon komponentit
 
-[https://i.imgur.com/wKTC8Vd.png](Photon unity)
+![](https://i.imgur.com/wKTC8Vd.png)
 
 
