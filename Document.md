@@ -13,3 +13,8 @@ Pystytimme oman palvelimen kyseiselle verkko toteutukselle. Tämä oli onnistui 
 
 ### Unity toteutus
 
+Unity vaati asennuksen Photon Unitu Networking(PUN) asset storesta tämän jälkeen meillä oli käytettävissä kaikki photonin komennot ja komponentit. 
+
+### Photon komponentit
+
+
