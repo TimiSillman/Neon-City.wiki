@@ -2,6 +2,8 @@
 
 [Home](home)
 
+[Document](document)
+
 [Plans](plans)
 
 &nbsp;&nbsp;[Seloste pelistä](plans#Seloste-pelistä)
