@@ -4,7 +4,7 @@
 http://student.labranet.jamk.fi/~K8861/NeonCity.rar
 
 ## Johdanto
-Lopputyön tavoitteena oli oppia uusia menetelmiä Unity pelimoottorissa. Molemmilla meillä pohjana oli jo kokemusta unity pelimoottorista. Lähdimme toteuttamaan arena multiplayer shooteria. Multiplayer osia oli molimmille meille uutta, joten lähdimme tutkimaan asiaa tarkemmin. Tässä dokumentissa käymme läpi asioita jotka ei käy ilmi koodissa tai itse pelissä.
+Lopputyön tavoitteena oli oppia uusia menetelmiä Unity pelimoottorissa. Molemmilla meillä pohjana oli jo kokemusta unity pelimoottorista. Lähdimme toteuttamaan arena multiplayer shooteria. Multiplayer osio oli molemmille meille uutta, joten lähdimme tutkimaan asiaa tarkemmin. Tässä dokumentissa käymme läpi asioita jotka ei käy ilmi koodissa tai itse pelissä.
 
 ## Toteutus
 
